@@ -23,6 +23,7 @@ I'm a Software Engineer with over 10 years experience working with a variety of 
   <a href="https://www.credly.com/badges/d260b54c-d0ef-4c27-bee6-7e3c28388cdb/public_url"><img src="cert-badges/aws-certified-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner" title="AWS Certified Cloud Practitioner" height="110"></a>
   <a href="https://www.credly.com/badges/255ba7d3-435d-40da-917e-29c0e284fd7c/public_url"><img src="cert-badges/aws-certified-ai-practitioner.png" alt="AWS Certified AI Practitioner" title="AWS Certified AI Practitioner" height="110"></a>
   <a href="https://learn.microsoft.com/api/credentials/share/en-au/AnthonySmith-0603/4D001FD1A8608BC5?sharingId=D661FCDAD5D933E"><img src="cert-badges/microsoft-certified-fundamentals-badge.svg" alt="Microsoft Certified: Azure Fundamentals" title="Microsoft Certified: Azure Fundamentals" height="110"></a>
+<a href="https://community.appian.com/members/anthonys299963-291593"><img src="cert-badges/certified-associate-developer.webp" alt="Appian Certified Associate Developer" title="Appian Certified Associate Developer" height="110"></a>
 </p>
 
 
